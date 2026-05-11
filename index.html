@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special for You ayu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero">
+        <div class="content">
+            <h1 class="fade-in">Hai, Sayang! ❤️</h1>
+            <p>Satu halaman kecil untuk seseorang yang luar biasa besar di hatiku.❤️</p>
+            <button onclick="tampilkanPesan()">Klik yah sayang</button>
+        </div>
+    </section>
+
+    <!-- SECTION 2: BIODATA -->
+    <section class="bio-data">
+        <h2>Biodata Si nyong</h2>
+        <div class="bio-container">
+            <ul>
+                <li><strong>Nama:</strong> [amnayurnaningsih j. hasim]</li>
+                <li><strong>Ulang Tahun:</strong> [01-01-2006]</li>
+                <li><strong>Hobi:</strong> [scrol tiktok]</li>
+                <li><strong>Hal yang Disukai:</strong> ardi! kalau bukan bilang yah itu sudah pd duluan,mmmmmm ❤️</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- SECTION 3: GALLERY -->
+    <section class="gallery">
+        <h2>Momen Kita Sayang</h2>
+        <div class="photo-container">
+            <div class="card"><img src="image.png" alt="Foto 1"></div>
+            <div class="card"><img src="image copy.png" alt="Foto 2"></div>
+            <div class="card"><img src="image copy 3.png" alt="Foto 3"></div>
+            <div class="card"><img src="image copy 2.png" alt="Foto 3"></div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: TIMELINE -->
+    <section class="timeline">
+        <h2>Kenangan Indah</h2>
+        <div class="timeline-item">
+            <h3>2025</h3>
+            <p>Pertama kali kita bertemu dan memulai segalanya.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>2026</h3>
+            <p>Jalan-jalan pertama kita yang tak terlupakan.</p>
+        </div>
+        <div class="timeline-item">
+            <h3>Hari Ini</h3>
+            <p>Masih terus jatuh cinta dengan nyong yang tersayang.</p>
+        </div>
+    </section>
+
+    <!-- SECTION 5: MINI GAME -->
+    <section class="mini-game">
+        <h2>Main Game Yuk!</h2>
+        <p>Coba tebak angka keberuntungan (1-10) untuk melihat pesan rahasia.</p>
+        <div class="game-box">
+            <input type="number" id="tebakan" min="1" max="10" placeholder="1-10">
+            <button onclick="mainGame()">Tebak!</button>
+        </div>
+        <p id="game-feedback"></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Dibuat dengan ❤️ oleh cio ngesalinn</p>
+    </footer>
+
+    <!-- POPUP MODAL -->
+    <div id="popup" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="tutupPesan()">&times;</span>
+            <h3>Pesan Untukmu:</h3>
+            <p id="pesan-cinta"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+:root {
+    --primary-pink: #ff4d6d;
+    --soft-pink: #ffe5ec;
+    --dark-pink: #c9184a;
+    --bg-color: #fff5f5;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: #333;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(255, 182, 193, 0.4), rgba(255, 182, 193, 0.4)), 
+                url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=2070') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 3.5rem;
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+/* Utility Buttons */
+button {
+    padding: 12px 25px;
+    background-color: var(--primary-pink);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: var(--dark-pink);
+}
+
+/* Sections General */
+section {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h2 {
+    color: var(--dark-pink);
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* Bio Section */
+.bio-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    display: inline-block;
+    text-align: left;
+    min-width: 300px;
+}
+
+.bio-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.bio-container li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Photo Gallery */
+.photo-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.card img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Timeline */
+.timeline-item {
+    background: var(--soft-pink);
+    margin: 15px auto;
+    padding: 20px;
+    border-left: 6px solid var(--primary-pink);
+    border-radius: 0 15px 15px 0;
+    text-align: left;
+    max-width: 600px;
+}
+
+/* Game Section */
+.game-box {
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--primary-pink);
+    width: 80px;
+}
+
+/* Modal Popup */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 450px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 10px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+footer {
+    padding: 40px;
+    background: var(--soft-pink);
+    text-align: center;
+}
